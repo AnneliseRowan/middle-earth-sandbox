@@ -30,10 +30,6 @@ export default function App() {
                         The One API
                     </a>
                     .
-                    <span className="muted" id="g321-moved-anchor"> GUIDE-321 test anchor.</span>
-                    <button type="button" className="btn ghost small" id="g321-final-badge">
-                        GUIDE-321 test badge
-                    </button>
                 </footer>
             </div>
         </BrowserRouter>
