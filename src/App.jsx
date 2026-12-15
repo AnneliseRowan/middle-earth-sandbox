@@ -30,7 +30,7 @@ export default function App() {
                         The One API
                     </a>
                     .
-                    <button type="button" className="btn ghost small" id="g684-target">
+                    <button type="button" className="btn ghost small" id="g684-moved">
                         GUIDE-684 test button
                     </button>
                 </footer>
