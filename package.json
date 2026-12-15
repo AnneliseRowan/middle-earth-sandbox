@@ -4,9 +4,11 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "node scripts/fetch-lore.mjs && vite build && cp dist/index.html dist/404.html",
-    "preview": "vite preview"
+    "dev": "npm run pendo:build-id && vite",
+    "build": "npm run pendo:build-id && node scripts/fetch-lore.mjs && vite build && cp dist/index.html dist/404.html && npm run pendo:build-register",
+    "preview": "vite preview",
+    "pendo:build-id": "pendo build create --manifest=.pendo-build/manifest.json --output=src/pendo-build.js",
+    "pendo:build-register": "pendo build register --manifest=.pendo-build/manifest.json --apiKey=4b2edab8-c3c9-4b0b-ae25-7e14b80c1b62 --env=io --endpoint=https://data.pendo-dev.pendo-dev.com"
   },
   "dependencies": {
     "react": "^18.3.1",
@@ -14,6 +16,7 @@
     "react-router-dom": "^6.30.1"
   },
   "devDependencies": {
+    "@pendo/web-sdk": "2.354.0",
     "@vitejs/plugin-react": "^4.3.4",
     "vite": "^5.4.19"
   }
