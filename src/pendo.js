@@ -1,3 +1,5 @@
+import { buildId } from './pendo-build.js';
+
 (function (apiKey) {
     if (apiKey === 'YOUR_PENDO_API_KEY') {
         console.info('[middle-earth-sandbox] Pendo API key not set; skipping Pendo install.');
@@ -25,6 +27,7 @@
     })(window, document, 'script', 'pendo');
 
     pendo.initialize({
+        buildId,
         visitor: {
             id: 'frodo_baggins',
             email: 'frodo@bagend.shire',

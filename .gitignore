@@ -4,3 +4,6 @@ dist
 .env.local
 public/lore.json
 .DS_Store
+# Pendo build tracking: made by `npm run pendo:build-id` before each build. The manifest is private.
+/.pendo-build/
+/src/pendo-build.js
